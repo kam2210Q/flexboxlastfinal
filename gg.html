@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flexbox Demo - Dark Theme</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      line-height: 1.6;
+      background: #121212; /* Dark background */
+      color: #e0e0e0; /* Light text */
+    }
+
+    header {
+      background: linear-gradient(135deg, #1e3c72, #2a5298); /* Blue gradient */
+      color: #fff;
+      text-align: center;
+      padding: 3rem 2rem;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    header p {
+      margin: 0.5rem 0;
+      font-size: 1.2rem;
+    }
+    .btn {
+      background: #ff4081; /* Vibrant accent */
+      color: white;
+      padding: 0.8rem 1.6rem;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-top: 1rem;
+      transition: background 0.3s ease;
+    }
+    .btn:hover {
+      background: #f50057;
+    }
+
+    section {
+      padding: 2.5rem;
+      text-align: center;
+    }
+    section h2 {
+      color: #ffca28; /* Gold accent */
+      margin-bottom: 1rem;
+    }
+
+    .features {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      margin-top: 1rem;
+    }
+    .card {
+      flex: 1 1 280px;
+      background: #1e1e1e;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+      transition: transform 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    .card p {
+      padding: 1rem;
+      color: #ccc;
+    }
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1rem;
+    }
+    .gallery img {
+      width: 300px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.6);
+      transition: transform 0.3s ease;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    footer {
+      background: #1c1c1c;
+      color: #e0e0e0;
+      display: flex;
+      justify-content: space-around;
+      padding: 2rem;
+      flex-wrap: wrap;
+    }
+    footer div {
+      flex: 1 1 220px;
+      margin: 1rem;
+    }
+    footer h3 {
+      color: #ff4081;
+    }
+    footer a {
+      color: #bbb;
+      text-decoration: none;
+      display: block;
+      margin: 0.3rem 0;
+      transition: color 0.3s ease;
+    }
+    footer a:hover {
+      color: #fff;
+    }
+
+    .copyright {
+      text-align: center;
+      background: #0d0d0d;
+      color: #888;
+      padding: 1rem;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to Flexbox Project</h1>
+    <p>Learn CSS Flexbox easily</p>
+    <button class="btn">Get Started</button>
+  </header>
+
+  <section>
+    <h2>Our Features</h2>
+    <div class="features">
+      <div class="card">
+        <img src="https://picsum.photos/536/354" alt="Responsive Design">
+        <p>Responsive Design – Works on all devices</p>
+      </div>
+      <div class="card">
+        <img src="https://picsum.photos/seed/picsum/536/354" alt="Easy Layout">
+        <p>Easy Layout – Flexbox makes it simple</p>
+      </div>
+      <div class="card">
+        <img src="https://picsum.photos/id/1011/536/354" alt="Modern UI">
+        <p>Modern UI – Clean and beautiful design</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Images Section</h2>
+    <div class="gallery">
+      <img src="https://picsum.photos/id/13/367/267" alt="Snow Mountain">
+      <img src="https://picsum.photos/id/16/367/267" alt="Sunlit Grass">
+      <img src="https://picsum.photos/id/15/367/267" alt="Road with Wind Turbines">
+    </div>
+  </section>
+
+  <section>
+    <h2>Gallery</h2>
+    <div class="gallery">
+      <img src="https://picsum.photos/id/17/367/267" alt="Workspace">
+      <img src="https://picsum.photos/id/18/367/267" alt="Ocean View">
+      <img src="https://picsum.photos/id/19/367/267" alt="Cityscape at Night">
+      <img src="https://picsum.photos/id/11/367/267" alt="Sunset Landscape">
+    </div>
+  </section>
+
+  <footer>
+    <div>
+      <h3>About Us</h3>
+      <p>We are passionate about teaching CSS Flexbox and helping developers create responsive web designs.</p>
+    </div>
+    <div>
+      <h3>Quick Links</h3>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </div>
+    <div>
+      <h3>Contact Us</h3>
+      <p>Email: kama.gmail.com</p>
+    </div>
+  </footer>
+
+  <div class="copyright">
+    © 2024 CSS Flexbox Demo. All rights reserved.
+  </div>
+</body>
+</html>
